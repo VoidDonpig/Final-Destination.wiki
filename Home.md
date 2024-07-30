@@ -1,0 +1,1 @@
+Welcome to Final-Destination wiki!
