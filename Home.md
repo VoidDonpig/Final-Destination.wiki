@@ -1,6 +1,7 @@
 ### Final-Destination の Wiki にようこそ!
 
 ## 目次
+### [インストール方法はこちらをクリック](https://github.com/VoidDonpig/Final-Destination/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)
 ### モンスター情報
 - [ゾンビ](https://github.com/VoidDonpig/Final-Destination/wiki/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E6%83%85%E5%A0%B1#%E3%82%BE%E3%83%B3%E3%83%93)
 - [ハスク](https://github.com/VoidDonpig/Final-Destination/wiki/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E6%83%85%E5%A0%B1#%E3%83%8F%E3%82%B9%E3%82%AF)
